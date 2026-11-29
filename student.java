@@ -9,5 +9,6 @@ public class student {
         System.out.println("Age: " + age);
         System.out.println("Course: " + course);
         System.out.println("Learning Git and GitHub!");
+        System.out.println("Thank You");
     }
 }
