@@ -9,5 +9,6 @@ public class Main {
         System.out.println("learning gihub");
         System.out.println("hello omkar");
        System.out.println("Learning GitHub Pull!");
+       System.out.println("Registration feature added!");
     }
 }
