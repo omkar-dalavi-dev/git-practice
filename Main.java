@@ -7,6 +7,7 @@ public class Main {
         System.out.println("My first project is now on GitHub!");
         System.out.println("hii omkar");
         System.out.println("learning gihub");
+        System.out.println("hello omkar");
        
     }
 }
